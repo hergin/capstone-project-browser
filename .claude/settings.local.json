@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/tmp/tree_output.txt:*)",
+      "Read(//tmp/**)",
+      "Bash(pip install:*)",
+      "Bash(python -c \":*)",
+      "Bash(pip --version)",
+      "Bash(python -m venv venv)",
+      "Bash(venv/Scripts/python.exe -m pip install -r requirements.txt -q)",
+      "Bash(venv/Scripts/python.exe -c \"import customtkinter, git; print\\(''venv OK — customtkinter'', customtkinter.__version__, ''| gitpython'', git.__version__\\)\")",
+      "Bash(for folder:*)",
+      "Bash(do echo:*)",
+      "Read(//c/Users/hergin/Desktop/capstone-project-browser/$folder/**)",
+      "Bash(done)",
+      "Bash(python -c \"from app.ui.main_window import MainWindow; print\\(''All imports OK''\\)\")"
+    ]
+  }
+}
